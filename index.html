@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap" rel="stylesheet">
+  
+  <title>Product preview card component</title>
+
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+
+    * {
+      margin: 0;
+      padding: 0;
+    }
+    
+    body {
+      display: flex;
+      background-color: hsl(30, 38%, 92%);
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      font-family: "Montserrat", sans-serif;
+    }
+
+    .container {
+      display: flex;
+      background-color: hsl(0, 0%, 100%);
+      width: 500px;
+      height: auto;
+      border-radius: 10px;
+      border: 2px rgb(245, 243, 243);
+      margin-bottom: 20px;
+    }
+
+    .main {
+      width: 200px;
+      display: flex;
+      flex-direction: column;
+      padding: 20px;
+      justify-content: space-around;
+    }
+
+    button {
+      margin-top: 30px;
+      padding: 10px 30px;
+      color: white;
+      background-color: hsl(158, 36%, 37%);
+      border-radius: 10px;
+      border-style: none;
+    }
+
+    button:hover {
+      background-color: hsl(158, 42%, 18%);
+      color: white;
+    }
+
+    .img {
+      background-image: url("./image-product-desktop.jpg");
+      background-repeat: no-repeat;
+      width: 250px;
+      background-size: cover;
+      border-radius: 10px 0 0 10px;
+    }
+
+    .amount {
+      margin-top: 10px;
+      color: hsl(158, 36%, 37%);
+      font-size: 25px;
+      font-weight: bold;
+    }
+
+    #del {
+      color: hsl(228, 12%, 48%);
+      font-size: medium;
+      margin-left: 10px;
+    }
+
+    .perfume, .paragraf {
+      color: hsl(228, 12%, 48%);
+      font-size: 12px;
+      line-height: 20px;
+      font-weight: 500;
+    }
+
+    .perfume {
+      letter-spacing: 4px;
+    }
+
+    .paragraf {
+      margin-top: 10px;
+    }
+
+    h1 {
+      margin-top: 10px;
+      font-size: 25px;
+    }
+
+    h1, .amount, #del {
+      font-family: "Fraunces", serif;
+      font-weight: 700;
+      line-height: 30px;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        display: flex;
+        flex-direction: column;
+        max-width: 70%;
+        height: auto;
+      }
+
+      .img {
+        width: 100%;
+      }
+
+      .paragraf, .amount {
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="img"></div>
+    <div class="main">
+      <p class="perfume">PERFUME</p>
+      <h1>Gabrielle Essence Eau De Parfum</h1>
+      <p class="paragraf">A floral, solar and voluptuous interpretation composed by Olivier Polge, Perfumer-Creator for the House fo CHANEL.</p>
+    <p class="amount">$149.99<del id="del">$169.99</del><br></p>
+    <button><img src="./icon-cart.svg" alt="">Add to Cart</button>
+  </div>
+  </div>
+   
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Paola Prajz</a>.
+  </div>
+</body>
+</html>
